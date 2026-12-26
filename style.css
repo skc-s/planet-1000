@@ -666,3 +666,14 @@ header{gap:18px}
  :root{--edge:18px;--safeTop:min(max(18px,env(safe-area-inset-top)),24px)}
  header{padding-right:84px}
 }
+
+/* Duo closed follow-up: title year, decision card and journal drawer top-right
+   were still under the pill/camera. Shift dialogs left clear of the 84px zone. */
+@media (min-width:440px) and (max-width:520px) and (pointer:coarse){
+ header{padding-right:100px}
+ #drawer,#decision,#lesson,#launchCheck{
+  width:calc(100% - 112px);
+  margin-left:14px;
+  margin-right:98px;
+ }
+}
