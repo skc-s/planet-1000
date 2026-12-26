@@ -1,5 +1,5 @@
 'use strict';
-const prefix='planet1000-'+self.registration.scope+'-',version=prefix+'4.0.0';
+const prefix='planet1000-'+self.registration.scope+'-',version=prefix+'4.0.1';
 const files=['./index.html','./style.css','./model.js','./app.js','./coast.js','./sky.js',
   './flight.js','./data/lab-world.js','./data/lab-life.js','./music.js','./chronicle.js','./data/echo.js','./data/later.js','./data/dispatch.js','./data/tech.js','./data/life.js','./data/culture.js','./data/ends.js','./manifest.webmanifest',
   './icons/192.png','./icons/512.png','./icons/apple.png','./icons/maskable.png'];

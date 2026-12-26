@@ -647,3 +647,22 @@ header{gap:18px}
 .compare canvas{position:absolute;inset:0;width:auto;height:auto;max-width:100%;max-height:100%}
 
 #bulletin b,#decision .choice strong,.log h4,.caption p{text-wrap:balance}
+
+/* Duo layout (measured: closed 466x678, open-vertical 669x869, open-horizontal 951x669).
+   Closed mode reports a large right safe-area inset (~84px); --edge taking max(left,right)
+   squeezed both sides and shifted content. Keep edges symmetric and give only the
+   header's right side clearance for the system pill / inner camera. */
+@media (min-width:440px) and (max-width:520px) and (pointer:coarse){
+ :root{--edge:14px;--safeTop:min(max(18px,env(safe-area-inset-top)),24px)}
+ #app{max-width:none}
+ header{padding-right:84px}
+}
+@media (min-width:620px) and (max-width:720px) and (pointer:coarse){
+ :root{--edge:18px}
+ #app{max-width:none}
+ #panel{width:min(100%,640px)}
+}
+@media (min-width:900px) and (max-width:1000px) and (pointer:coarse){
+ :root{--edge:18px;--safeTop:min(max(18px,env(safe-area-inset-top)),24px)}
+ header{padding-right:84px}
+}
