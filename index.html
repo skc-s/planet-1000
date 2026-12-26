@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050e20">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>惑星1000年シミュレーター｜地球の1000年を育てる無料シミュレーション</title>
+<meta name="description" content="2026年から3026年へ。政策を決めて地球の1000年を育てる、無料のシミュレーションゲーム。出来事に答え、科学の進歩を見届け、50種類の結末を目指そう。">
+<meta property="og:title" content="惑星1000年シミュレーター">
+<meta property="og:description" content="あなたの政策で地球の1000年を描くシミュレーションゲーム。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://skc-s.github.io/planet-1000/">
+<meta property="og:image" content="https://skc-s.github.io/planet-1000/icons/512.png">
+<meta name="twitter:card" content="summary">
+
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/apple.png">
+<link rel="icon" href="./icons/192.png">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="space" aria-hidden="true"></canvas>
+<div id="app">
+<header>
+<div id="brand"><svg viewBox="0 0 50 44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="24" cy="23" r="14"/><path d="M10 22C-2 31 2 39 26 29S52 9 38 12"/><path d="M35 0Q36 7 42 7Q36 8 35 15Q34 8 28 7Q34 6 35 0" stroke="none" fill="currentColor"/></svg><span></span></div>
+<div id="calendar" hidden><strong></strong><div id="timeline"><i></i></div><span>3026</span></div>
+<div class="right"><button id="journal" class="tool" hidden></button><button class="tool" id="sound"></button><button class="tool" id="settings"></button></div>
+</header>
+<main id="intro">
+<div class="heading"><h1></h1><div id="subtitle"></div></div>
+<div class="viewport" id="homeView"></div>
+<div id="launch">
+<div class="years">2026<i></i><svg viewBox="0 0 20 20"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0"/></svg><i></i>3026</div>
+<button id="start" class="primary"></button>
+<div id="continue" hidden><button class="minor" id="resume"></button></div>
+</div>
+<footer id="note"></footer>
+</main>
+<main id="play" hidden>
+<div id="stage">
+  <div id="playView" class="viewport"></div>
+  <button id="bulletin" type="button"></button>
+<section id="decision" aria-label="Question" hidden></section>
+</div>
+<section id="panel">
+  <button type="button" id="folded" hidden></button>
+  <div id="stats"></div>
+  <div id="tune">
+    <div id="policyTabs"></div>
+    <div id="policies"></div>
+  </div>
+  <div id="clock">
+    <button id="pause"></button>
+    <div id="speeds"><span></span><button></button><button></button><button></button></div>
+    <button type="button" id="jump"></button>
+  </div>
+  <button type="button" id="paper"><b></b><span id="strip"><span></span></span></button>
+  <button type="button" id="message" hidden><span class="avatar"></span><span role="status"></span></button>
+</section>
+</main>
+<main id="end" hidden>
+<div id="endView" class="viewport"></div>
+<section id="result"></section>
+</main>
+<section id="film" hidden></section>
+<section id="flight" hidden>
+  <div id="flightTitle"></div><div id="flightPlanet"></div>
+  <div id="flightInfo"><div></div><button type="button" id="land"></button></div>
+</section>
+</div>
+<dialog id="launchCheck" aria-labelledby="jumpTitle"></dialog>
+<dialog id="lesson" aria-labelledby="lessonTitle" aria-describedby="lessonInfo"></dialog>
+<dialog id="drawer" aria-labelledby="drawerTitle"><div class="dialogHead"><h2 id="drawerTitle"></h2><button id="close" class="tool"></button></div><nav></nav><div id="content"></div></dialog>
+<script src="./model.js"></script>
+<script src="./data/tech.js"></script>
+<script src="./data/life.js"></script>
+<script src="./data/culture.js"></script>
+<script src="./data/ends.js"></script>
+<script src="./data/dispatch.js"></script>
+<script src="./data/echo.js"></script>
+<script src="./data/later.js"></script>
+<script src="./data/lab-world.js"></script>
+<script src="./data/lab-life.js"></script>
+<script src="./flight.js"></script>
+<script src="./music.js"></script>
+<script src="./chronicle.js"></script>
+<script src="./coast.js"></script>
+<script src="./sky.js"></script>
+<script src="./app.js"></script>
+<script id="install">if("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("./sw.js").catch(()=>{});</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"6c8162f326f24eda98be4ffb43134be2"}'></script>
+</body></html>

@@ -1,0 +1,19 @@
+{
+ "name":"惑星1000年シミュレーター",
+ "short_name":"惑星1000年",
+ "lang":"ja",
+ "description":"2026年から3026年へ。あなたの政策で地球の1000年を描くシミュレーションゲーム。",
+ "id":"./",
+ "scope":"./",
+ "start_url":"./index.html",
+ "display":"standalone",
+ "orientation":"any",
+ "background_color":"#050e20",
+ "theme_color":"#050e20",
+ "icons":[
+   {"src":"./icons/192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+   {"src":"./icons/512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+   {"src":"./icons/maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+ ],
+ "categories":["games","simulation"]
+}
