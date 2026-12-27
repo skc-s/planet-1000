@@ -677,3 +677,20 @@ header{gap:18px}
   margin-right:98px;
  }
 }
+
+/* Duo closed v3: drawer rule needs :has() specificity to win; title year clear
+   of the pill; decision/lesson cards wider again (only partial right shift). */
+@media (min-width:440px) and (max-width:520px) and (pointer:coarse){
+ #drawer:has(#clippings){
+  width:calc(100% - 112px);
+  height:min(96dvh,900px);
+  margin-left:14px;
+  margin-right:98px;
+ }
+ h1{font-size:min(8dvh,11vw)}
+ #decision,#lesson{
+  width:calc(100% - 70px);
+  margin-left:14px;
+  margin-right:56px;
+ }
+}
